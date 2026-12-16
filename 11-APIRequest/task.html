@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile</title>
+    <style>
+       
+    body {
+        background-color: #212121;
+        color: white;
+        font-family: Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 50px;
+    }
+
+    #btn {
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        background-color: #238636;
+        color: white;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+
+    #btn:hover {
+        background-color: #2ea043;
+    }
+
+    .card {
+        width: 300px;
+        background-color: #2d2d2d;
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        margin-top: 20px;
+    }
+
+    .card img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 15px;
+    }
+
+    .card h2 {
+        margin: 10px 0;
+    }
+
+    .card p {
+        color: #ccc;
+        font-size: 18px;
+    }
+</style> 
+    
+</head>
+
+<body style="background-color: #212121; color: white;">
+
+    <button id="btn">Get GitHub Profile</button>
+
+    <script>
+        const button = document.getElementById("btn");
+
+        button.addEventListener("click", function () {
+
+            const requestUrl =
+                'https://api.github.com/users/hiteshchoudhary';
+
+            const xhr = new XMLHttpRequest();
+
+            xhr.open('GET', requestUrl);
+
+            xhr.onload = function () {
+
+                const data = JSON.parse(xhr.responseText);
+
+                const card = document.createElement("div");
+                card.className = "card";
+
+                const image = document.createElement("img");
+                image.src = data.avatar_url;
+                image.width = 200;
+
+                const username = document.createElement("h2");
+                username.innerText = data.login;
+
+                const followers = document.createElement("p");
+                followers.innerText =
+                    "Followers: " + data.followers;
+
+                card.appendChild(image);
+                card.appendChild(username);
+                card.appendChild(followers);
+
+                document.body.appendChild(card);
+            };
+
+            xhr.send();
+
+        });
+    </script>
+
+</body>
+</html>

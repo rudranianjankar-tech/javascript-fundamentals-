@@ -54,20 +54,27 @@ console.log(String(NaN));
 let name = "anaya";
 console.log(`hello ${name}`);
 
+let age = 19;
+console.log(`my age is ${age} `)
+
 //string concatenation
 let str1 = "hello";
 let str2 = "world";
 console.log(str1 + " " + str2);
 
-//const newname = new String('hmmmm-wp')//zstring object
-/*console.log(newname[0]);
+console.log("5" + 2); // "52" //string concatenate
+console.log("5" - 2); // 3  //no string concatenate , just numeric conversion
+
+//const newname = new String('')//zstring object
+const newname = "hello world";
+console.log(newname[0]);
 console.log(newname.length);
 console.log(newname.toUpperCase());
-console.log(newname.indexOf('m'));
-console.log(newname.substring(0,4));
-console.log(newname.slice(-3));
-console.log(newname.trim());
-console.log(newname.replace("wp","wassup"));
-console.log(newname.includes("wp"));
-console.log(newname.slice(-3));
-console.log(newname.split("-"));*/
+console.log(newname.toLowerCase());
+console.log(newname.indexOf('o'));
+console.log(newname.substring(0,4));//part of string
+console.log(newname.slice(-3));//part extract
+console.log(newname.trim());//extra spaces remove
+console.log(newname.replace("world","java"));
+console.log(newname.includes("o"));
+console.log(newname.split("-"));

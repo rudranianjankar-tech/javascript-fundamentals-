@@ -19,15 +19,15 @@ console.log(typeof isStudent);
 //4. Null
 let emptyValue = null;
 console.log(emptyValue);
-console.log(typeof emptyValue);
+console.log(typeof emptyValue);//object its historical bug jo backward compatibility ke liye retain kiya gaya hai
 
 //5. Undefined
 let undefinedValue;
 console.log(undefinedValue);
-console.log(typeof undefinedValue);
+console.log(typeof undefinedValue);//undefined
 
 //6. Symbol
-let id = Symbol("123");
+let id = Symbol("123");//creating unique value
 console.log(id);
 console.log(typeof id);
 
@@ -51,20 +51,23 @@ console.log(typeof id1);
 //non-primitive data type
 
 //1. Object
+//multiple values are stored in key value pairs
 let student = {
     name: "ashi",
     age:19
 }
 console.log(student);
+console.log(student.name);
 console.log(typeof student);
 
 //2. Array
 let numbers = [1,2,3,4,5];
-console.log(numbers);
+console.log(numbers[0]);
 console.log(typeof numbers);
 //arrays are also objects in JavaScript, they have some special properties and methods to work with them
 
 //3. Function
+//function is a reusable block of code to perform specific task
 function greet(){
     console.log("Hello, welcome to JavaScript!");
 }   

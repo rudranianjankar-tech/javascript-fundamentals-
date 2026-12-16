@@ -17,6 +17,6 @@ console.log(newname.substring(0,4));//negative values are not allowed in substri
 console.log(newname.slice(-3));//negative values are allowed in slice() method
 console.log(newname.trim());//removes whitespace from both ends of a string
 console.log(newname.replace("an","van"));
-console.log(newname.includes("wp"));
+console.log(newname.includes("an"));
 console.log(newname.slice(-3));
 console.log(newname.split("-"));//splits a string into an array of substrings based on the specified separator
