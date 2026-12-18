@@ -49,3 +49,11 @@ function show(arr){
 }
 show(marks);
 show(marks[0]);//passing a single element of the array as an argument to the function show
+
+function prices(...price){
+    return price;
+}
+console.log(prices(100,200,3000));
+//this keyword - refers to the current execution context,
+//its value is depends on how function is called
+

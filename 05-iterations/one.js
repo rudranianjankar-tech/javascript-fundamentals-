@@ -1,8 +1,8 @@
 //for loop 
 //A for loop is used to repeat a block of code a specific number of times.
-for(let i=0 ; i<=10 ;i++){
-    console.log(i);
-}
+//for(let i=0 ; i<=10 ;i++){
+  //  console.log(i);
+//}
 //console.log(i);//error as variable scope it only exists inside the loop
 
 //using if

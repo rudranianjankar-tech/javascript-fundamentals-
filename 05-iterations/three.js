@@ -39,7 +39,7 @@ map.set('IN', "India");
 //looping through a map
 for(const [key,value]of map){
     console.log(key ,"-",value);
-}
+}//
 //const [key, value] = ["IN", "India"];
 
 //for of doesnt work on object because 
